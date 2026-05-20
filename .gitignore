@@ -1,0 +1,57 @@
+*swp
+.idea
+.DS_Store
+package-lock.json
+
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules
+miniprogram_npm
+
+
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+
+
+# vscode
+.vscode/
+
+# jetbrains
+.idea/
+
+# 微信开发者工具本地配置（强烈建议忽略）
+project.private.config.json
+
+# env
+.env
+.env.local
+.env.*
+
+# test cache
+coverage/
+
+# 临时文件
+tmp/
+temp/
+
+# git submodule cache
+.gitmodules
+
+# cloud function dependencies
+cloudfunctions/**/node_modules/
+
+# miniprogram build cache
+miniprogram_npm/
+
+# 上传产物
+release/
+
+# system
+Thumbs.db
